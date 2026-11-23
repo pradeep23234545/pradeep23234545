@@ -78,8 +78,8 @@ _Newest first. This list updates itself when I publish a new repository._
 - **[Steam-Game-Discovery-System](https://github.com/pradeep23234545/Steam-Game-Discovery-System)** — An interactive Streamlit-based game recommendation and analytics dashboard using Steam data.
   <sub>Python · Streamlit · Recommendation System · Data Analytics</sub>
 
-- **[Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/Smart-Inbox-to-Calendar-Assistant)** — Autonomous Gmail agent that finds time-bound commitments in email (meetings, exams, due dates) and adds them to Google Calendar with smart reminders.
-  <sub>Python · Machine Learning · Gmail API · Google Calendar API</sub>
+- **[MailSync-Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/MailSync-Smart-Inbox-to-Calendar-Assistant)** — A public project from my GitHub portfolio.
+  <sub>Python</sub>
 
 - **[portfolio-from-resume](https://github.com/pradeep23234545/portfolio-from-resume)** — AI-powered platform that turns a resume, GitHub profile and LinkedIn export into a polished portfolio website.
   <sub>TypeScript · AI · Web App</sub>
