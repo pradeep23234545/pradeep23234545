@@ -68,9 +68,12 @@ A full-stack smart-city command centre that clears the road _before_ an emergenc
 *Every public repository, refreshed automatically by GitHub Actions. New projects appear here without editing this section by hand.*
 
 <!-- AUTO-PROJECTS:START -->
-### ⭐ All public projects (9)
+### ⭐ All public projects (10)
 
 _Newest first. This list updates itself when I publish a new repository._
+
+- **[Workora-Interactive-Dashboard](https://github.com/pradeep23234545/Workora-Interactive-Dashboard)** — A public project from my GitHub portfolio.
+  <sub>Python</sub>
 
 - **[Emergency-Response-System](https://github.com/pradeep23234545/Emergency-Response-System)** — AI-powered predictive emergency corridor for SIH 2026: predictive routing, green-wave traffic signals, multi-vehicle priority and live hospital ETA alerts.
   <sub>TypeScript · React · Node.js · Express · SQLite</sub>
