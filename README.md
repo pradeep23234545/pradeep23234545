@@ -68,9 +68,12 @@ A full-stack smart-city command centre that clears the road _before_ an emergenc
 *Every public repository, refreshed automatically by GitHub Actions. New projects appear here without editing this section by hand.*
 
 <!-- AUTO-PROJECTS:START -->
-### ⭐ All public projects (10)
+### ⭐ All public projects (11)
 
 _Newest first. This list updates itself when I publish a new repository._
+
+- **[Leetcode_solutions](https://github.com/pradeep23234545/Leetcode_solutions)** — A public project from my GitHub portfolio.
+  <sub>Python</sub>
 
 - **[Workora-Interactive-Dashboard](https://github.com/pradeep23234545/Workora-Interactive-Dashboard)** — A public project from my GitHub portfolio.
   <sub>Python</sub>
