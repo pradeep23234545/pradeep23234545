@@ -72,6 +72,9 @@ A full-stack smart-city command centre that clears the road _before_ an emergenc
 
 _Newest first. This list updates itself when I publish a new repository._
 
+- **[Steam-Game-Discovery-System](https://github.com/pradeep23234545/Steam-Game-Discovery-System)** — An interactive Streamlit-based game recommendation and analytics dashboard using Steam data.
+  <sub>Python · Streamlit · Recommendation System · Data Analytics</sub>
+
 - **[Leetcode_solutions](https://github.com/pradeep23234545/Leetcode_solutions)** — A public project from my GitHub portfolio.
   <sub>Python</sub>
 
@@ -80,9 +83,6 @@ _Newest first. This list updates itself when I publish a new repository._
 
 - **[Emergency-Response-System](https://github.com/pradeep23234545/Emergency-Response-System)** — AI-powered predictive emergency corridor for SIH 2026: predictive routing, green-wave traffic signals, multi-vehicle priority and live hospital ETA alerts.
   <sub>TypeScript · React · Node.js · Express · SQLite</sub>
-
-- **[Steam-Game-Discovery-System](https://github.com/pradeep23234545/Steam-Game-Discovery-System)** — An interactive Streamlit-based game recommendation and analytics dashboard using Steam data.
-  <sub>Python · Streamlit · Recommendation System · Data Analytics</sub>
 
 - **[MailSync-Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/MailSync-Smart-Inbox-to-Calendar-Assistant)** — A public project from my GitHub portfolio.
   <sub>Python</sub>
