@@ -72,6 +72,12 @@ A full-stack smart-city command centre that clears the road _before_ an emergenc
 
 _Newest first. This list updates itself when I publish a new repository._
 
+- **[MailSync-Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/MailSync-Smart-Inbox-to-Calendar-Assistant)** — A public project from my GitHub portfolio.
+  <sub>Python</sub>
+
+- **[pradeep23234545.github.io](https://github.com/pradeep23234545/pradeep23234545.github.io)** · [Live demo](https://pradeep23234545.github.io/) — My personal portfolio website
+  <sub>JavaScript · HTML · CSS · GitHub Pages</sub>
+
 - **[Steam-Game-Discovery-System](https://github.com/pradeep23234545/Steam-Game-Discovery-System)** — An interactive Streamlit-based game recommendation and analytics dashboard using Steam data.
   <sub>Python · Streamlit · Recommendation System · Data Analytics</sub>
 
@@ -84,9 +90,6 @@ _Newest first. This list updates itself when I publish a new repository._
 - **[Emergency-Response-System](https://github.com/pradeep23234545/Emergency-Response-System)** — AI-powered predictive emergency corridor for SIH 2026: predictive routing, green-wave traffic signals, multi-vehicle priority and live hospital ETA alerts.
   <sub>TypeScript · React · Node.js · Express · SQLite</sub>
 
-- **[MailSync-Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/MailSync-Smart-Inbox-to-Calendar-Assistant)** — A public project from my GitHub portfolio.
-  <sub>Python</sub>
-
 - **[portfolio-from-resume](https://github.com/pradeep23234545/portfolio-from-resume)** — AI-powered platform that turns a resume, GitHub profile and LinkedIn export into a polished portfolio website.
   <sub>TypeScript · AI · Web App</sub>
 
@@ -95,9 +98,6 @@ _Newest first. This list updates itself when I publish a new repository._
 
 - **[tern-search](https://github.com/pradeep23234545/tern-search)** — A self-hosted private search engine powered by SearXNG, Docker, and Valkey, featuring a privacy-focused search experience with a custom Chrome-inspired, responsive interface.
   <sub>JavaScript · SearXNG · Docker · Valkey</sub>
-
-- **[pradeep23234545.github.io](https://github.com/pradeep23234545/pradeep23234545.github.io)** · [Live demo](https://pradeep23234545.github.io/) — My personal portfolio website
-  <sub>JavaScript · HTML · CSS · GitHub Pages</sub>
 
 - **[AI-Research-Agent](https://github.com/pradeep23234545/AI-Research-Agent)** — Autonomous deep-research agent that searches the live web, reasons with the ReAct pattern and writes source-cited Markdown reports.
   <sub>Python · Groq LLM · DuckDuckGo Search · ReAct Agent</sub>
