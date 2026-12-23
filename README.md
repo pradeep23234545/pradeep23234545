@@ -43,68 +43,16 @@ Explore my personal portfolio to learn more about me, see my featured projects, 
 
 <div align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Exploring-7C3AED?style=flat-square" alt="AI and Machine Learning"/>
-  <img src="https://img.shields.io/badge/Web%20Development-Building-0891B2?style=flat-square" alt="Web Development"/>
-  <img src="https://img.shields.io/badge/Automation-Experimenting-0F766E?style=flat-square" alt="Automation"/>
+  <img src="https://img.shields.io/badge/Generative%20AI%20%26%20LLMs-Learning-9333EA?style=flat-square" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Data%20Analytics%20%26%20BI-Exploring-2563EB?style=flat-square" alt="Data Analytics"/>
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-Building-0891B2?style=flat-square" alt="Full Stack Development"/>
+  <img src="https://img.shields.io/badge/Cloud%20Computing%20%26%20DevOps-Learning-EA580C?style=flat-square" alt="Cloud and DevOps"/>
+  <img src="https://img.shields.io/badge/Intelligent%20Automation-Experimenting-0F766E?style=flat-square" alt="Intelligent Automation"/>
+  <img src="https://img.shields.io/badge/ERP%20%26%20Business%20Systems-Developing-4F46E5?style=flat-square" alt="ERP and Business Systems"/>
   <img src="https://img.shields.io/badge/Web3%20%26%20Blockchain-Learning-475569?style=flat-square" alt="Web3 and Blockchain"/>
+  <img src="https://img.shields.io/badge/Open%20Source-Contributing-16A34A?style=flat-square" alt="Open Source"/>
 </div>
 
-## 🏆 Featured Project
-
-### 🚑 [AI-Powered Predictive Emergency Corridor](https://github.com/pradeep23234545/Emergency-Response-System)
-
-**Smart India Hackathon 2026 · Problem Statement SIH26205 · Team Vision**
-
-A full-stack smart-city command centre that clears the road _before_ an emergency vehicle gets there. It predicts congestion, plans routes on forecast traffic, runs a green wave of traffic signals ahead of ambulances and fire engines, decides who gets the green when several vehicles compete for one junction, and alerts hospitals with a live ETA.
-
-- 🚦 **Green-wave signal control** with pre-clear and restore phases
-- 🧠 **Priority formula** `P = 0.5·S + 0.3·(1/ETA) + 0.2·W` for multi-vehicle coordination
-- 🏥 **Hospital pre-alerts** with automatic bed reservation
-- 📊 **A/B benchmark** measuring about 28% faster emergency response
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-
-## 🚀 Projects & Repositories
-
-*Every public repository, refreshed automatically by GitHub Actions. New projects appear here without editing this section by hand.*
-
-<!-- AUTO-PROJECTS:START -->
-### ⭐ All public projects (11)
-
-_Newest first. This list updates itself when I publish a new repository._
-
-- **[MailSync-Smart-Inbox-to-Calendar-Assistant](https://github.com/pradeep23234545/MailSync-Smart-Inbox-to-Calendar-Assistant)** — A public project from my GitHub portfolio.
-  <sub>Python</sub>
-
-- **[pradeep23234545.github.io](https://github.com/pradeep23234545/pradeep23234545.github.io)** · [Live demo](https://pradeep23234545.github.io/) — My personal portfolio website
-  <sub>JavaScript · HTML · CSS · GitHub Pages</sub>
-
-- **[Steam-Game-Discovery-System](https://github.com/pradeep23234545/Steam-Game-Discovery-System)** — An interactive Streamlit-based game recommendation and analytics dashboard using Steam data.
-  <sub>Python · Streamlit · Recommendation System · Data Analytics</sub>
-
-- **[Leetcode_solutions](https://github.com/pradeep23234545/Leetcode_solutions)** — A public project from my GitHub portfolio.
-  <sub>Python</sub>
-
-- **[Workora-Interactive-Dashboard](https://github.com/pradeep23234545/Workora-Interactive-Dashboard)** — A public project from my GitHub portfolio.
-  <sub>Python</sub>
-
-- **[Emergency-Response-System](https://github.com/pradeep23234545/Emergency-Response-System)** — AI-powered predictive emergency corridor for SIH 2026: predictive routing, green-wave traffic signals, multi-vehicle priority and live hospital ETA alerts.
-  <sub>TypeScript · React · Node.js · Express · SQLite</sub>
-
-- **[portfolio-from-resume](https://github.com/pradeep23234545/portfolio-from-resume)** — AI-powered platform that turns a resume, GitHub profile and LinkedIn export into a polished portfolio website.
-  <sub>TypeScript · AI · Web App</sub>
-
-- **[retail-demand-forecasting](https://github.com/pradeep23234545/retail-demand-forecasting)** — DemandCast: ML retail demand forecasting with an interactive Streamlit dashboard, what-if scenarios and inventory alerts.
-  <sub>Python · Machine Learning · Streamlit · Jupyter</sub>
-
-- **[tern-search](https://github.com/pradeep23234545/tern-search)** — A self-hosted private search engine powered by SearXNG, Docker, and Valkey, featuring a privacy-focused search experience with a custom Chrome-inspired, responsive interface.
-  <sub>JavaScript · SearXNG · Docker · Valkey</sub>
-
-- **[AI-Research-Agent](https://github.com/pradeep23234545/AI-Research-Agent)** — Autonomous deep-research agent that searches the live web, reasons with the ReAct pattern and writes source-cited Markdown reports.
-  <sub>Python · Groq LLM · DuckDuckGo Search · ReAct Agent</sub>
-
-- **[restaurant-ecommerce-platform](https://github.com/pradeep23234545/restaurant-ecommerce-platform)** · [Live demo](https://pradeep23234545.github.io/restaurant-ecommerce-platform/) — The Zaika Loft: responsive restaurant website with a categorised menu, shopping cart, order total and Cash on Delivery / UPI checkout options.
-  <sub>HTML · CSS · JavaScript</sub>
-<!-- AUTO-PROJECTS:END -->
 
 ## 🛠️ Technology Toolbox
 
