@@ -117,6 +117,49 @@ _Newest first. This list updates itself when I publish a new repository._
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,linux" alt="Git, GitHub, GitHub Actions, Docker, VS Code and Linux"/>
 </div>
 
+## 📜 Certifications
+
+<div align="center">
+
+### ☁️ Cloud Computing & DevOps
+
+<img src="https://img.shields.io/badge/Microsoft-Microsoft%20Azure%20Essentials-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+<img src="https://img.shields.io/badge/AWS-AWS%20with%20AI-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS with AI" />
+
+### 🤖 Artificial Intelligence & Generative AI
+
+<img src="https://img.shields.io/badge/SkillQuest-Generative%20AI%20Literacy-8B5CF6?style=flat-square&logoColor=white" alt="Generative AI Literacy" />
+<img src="https://img.shields.io/badge/Generative%20AI-Building%20GenAI%20Apps-412991?style=flat-square" alt="Building Generative AI Apps" />
+<img src="https://img.shields.io/badge/Software%20Engineering-SDLC%20with%20AI-6366F1?style=flat-square" alt="SDLC with AI" />
+
+### 📊 Data Analytics & Business Intelligence
+
+<img src="https://img.shields.io/badge/IBM-SQL%20and%20Relational%20Databases%20101-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM SQL" />
+<img src="https://img.shields.io/badge/Power%20BI-Power%20BI%20for%20Beginners-F2C811?style=flat-square&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/LinkedIn%20Learning-Data%20Analytics%20Foundations-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Data Analytics Foundations" />
+<img src="https://img.shields.io/badge/Simplilearn-Introduction%20to%20Data%20Analytics-1179EF?style=flat-square" alt="Simplilearn" />
+
+### 💼 Industry Job Simulations
+
+<img src="https://img.shields.io/badge/Deloitte-Data%20Analytics%20Job%20Simulation-86BC25?style=flat-square&logo=deloitte&logoColor=white" alt="Deloitte" />
+<img src="https://img.shields.io/badge/Forage-GenAI%20Powered%20Data%20Analytics-2563EB?style=flat-square" alt="Forage" />
+
+### 💻 Software Development & Emerging Technologies
+
+<img src="https://img.shields.io/badge/Campus%20Credential-Java%20Workshop%20Completion-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Workshop" />
+<img src="https://img.shields.io/badge/Web3-Course%20Completion-627EEA?style=flat-square&logo=ethereum&logoColor=white" alt="Web3" />
+<img src="https://img.shields.io/badge/Innovation-Rapid%20Prototyping-FF6B6B?style=flat-square" alt="Rapid Prototyping" />
+
+### 🏆 Professional Development & Achievements
+
+<img src="https://img.shields.io/badge/NPTEL-Soft%20Skill%20Development-9D4EDD?style=flat-square" alt="NPTEL" />
+<img src="https://img.shields.io/badge/Hacktoberfest-Open%20Source%20Participation-FF8AE2?style=flat-square&logo=github&logoColor=white" alt="Hacktoberfest" />
+<img src="https://img.shields.io/badge/TVS%20Credit-E.P.I.C%208.0%20IT%20Challenge-005BAC?style=flat-square" alt="TVS Credit" />
+
+</div>
+
+---
+
 ## 📊 GitHub Snapshot
 
 <div align="center">
