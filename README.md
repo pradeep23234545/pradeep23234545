@@ -126,6 +126,19 @@ _Newest first. This list updates itself when I publish a new repository._
   <img src="https://streak-stats.demolab.com?user=pradeep23234545&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </div>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/pradeep23234545/pradeep23234545/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/pradeep23234545/pradeep23234545/output/snake.svg" />
+    <img alt="Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/pradeep23234545/pradeep23234545/output/snake.svg" />
+  </picture>
+</p>
+
 ## 🤝 Let's Connect
 
 I'm always glad to connect with fellow learners, developers, and people working on interesting ideas.
